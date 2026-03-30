@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SD Financial Services</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #fffaf0, #f5f5f5);
+      color: #333;
+    }
+
+    /* HEADER */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: bold;
+      color: #d4af37;
+    }
+
+    .logo span {
+      color: #c0392b;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      background: linear-gradient(45deg, #d4af37, #c0392b);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 5px 15px rgba(192,57,43,0.3);
+    }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 45px;
+      color: #d4af37;
+    }
+
+    .hero p {
+      color: #666;
+    }
+
+    /* SERVICES */
+    .services {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 40px;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid #eee;
+      margin: 15px;
+      padding: 25px;
+      width: 260px;
+      border-radius: 15px;
+      transition: 0.3s;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 30px rgba(212,175,55,0.3);
+    }
+
+    /* SECTIONS */
+    .section {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .section h2 {
+      color: #d4af37;
+    }
+
+    /* CONTACT BUTTONS */
+    .contact-buttons button {
+      margin: 10px;
+    }
+
+    /* FLOATING BUTTONS */
+    .floating {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .float-btn {
+      padding: 12px;
+      border-radius: 50%;
+      border: none;
+      font-size: 18px;
+      cursor: pointer;
+      color: white;
+    }
+
+    .call {
+      background: #c0392b;
+    }
+
+    .whatsapp {
+      background: green;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: white;
+      color: #777;
+      margin-top: 30px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">SD <span>Financial</span></div>
+  <a href="tel:7003935060">
+    <button class="btn">Call Now</button>
+  </a>
+</header>
+
+<section class="hero">
+  <h1>Smart Loan Solutions</h1>
+  <p>Quick Approval • Transparent Process • Trusted Service</p>
+</section>
+
+<section class="services">
+  <div class="card">
+    <h3>Personal Loans</h3>
+    <p>Quick financial support for personal needs.</p>
+  </div>
+
+  <div class="card">
+    <h3>Business Loans</h3>
+    <p>Helping your business grow efficiently.</p>
+  </div>
+
+  <div class="card">
+    <h3>Short-Term Lending</h3>
+    <p>Instant funds for urgent requirements.</p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>About Us</h2>
+  <p>SD Financial Services provides reliable and transparent lending solutions with fast approvals and flexible repayment options.</p>
+</section>
+
+<section class="section">
+  <h2>Contact</h2>
+  <p><strong>Swayam Dutta</strong></p>
+  <p>📞 7003935060</p>
+
+  <div class="contact-buttons">
+    <a href="tel:7003935060">
+      <button class="btn">Call</button>
+    </a>
+
+    <a href="https://wa.me/917003935060">
+      <button class="btn">WhatsApp</button>
+    </a>
+  </div>
+</section>
+
+<!-- Floating Buttons -->
+<div class="floating">
+  <a href="tel:7003935060">
+    <button class="float-btn call">📞</button>
+  </a>
+
+  <a href="https://wa.me/917003935060">
+    <button class="float-btn whatsapp">💬</button>
+  </a>
+</div>
+
+<footer>
+  <p>© 2026 SD Financial Services</p>
+</footer>
+
+</body>
+</html>
